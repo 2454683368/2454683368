@@ -12,6 +12,9 @@
   <a href="https://delightful-tree-0624e6b00.5.azurestaticapps.net"><img src="https://img.shields.io/badge/Portfolio-Azure%20Direct%20(No%20VPN)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Portfolio" /></a>
 </p>
 
+**[打开交互作品集 / Interactive Portfolio](https://xiangyu-bao-portfolio.airyrowan65.chatgpt.site/)** · 8 个项目、界面大图与操作演示  
+[Azure 版 / Azure mirror](https://delightful-tree-0624e6b00.5.azurestaticapps.net/)
+
 > **核心方法论 / Core Philosophy**：LLM 负责语义理解、规划与质询；数值计算、合规校验与风险边界由 **Python 确定性规则引擎** 兜底，确保结果可追溯、可复算、可复核。  
 > *LLM handles semantics &amp; critique; deterministic Python engines enforce math, guardrails, and auditability.*
 
@@ -99,6 +102,12 @@
 - **亮点 / Highlights**：整合智能问答（43 项技能 + 160+ 契约级 Mock 网关 + MCP 制度检索）与公募基金营销本体（7 域 / 21 实体 / 24 关系 / OWL 2 `.ttl` 导出 / R01–R06 确定性护栏）。*（基于实习经验脱敏重构，不含任何真实公司名与内部语料）*
 - *De-branded architecture unifying enterprise fund QA (43 skills, MCP retrieval) with a marketing ontology and deterministic Python analytics.*
 
+<details>
+<summary>📐 公开脱敏架构示意 / View public architecture diagram</summary>
+<br/>
+<img src="./assets/fundai-public-architecture.svg" width="100%" alt="FundAI：制度检索、模拟网关、本体与规则检查的公开架构示意" />
+</details>
+
 ---
 
 ### 2️⃣ AI 工程沙箱与产品原型 / AI Engineering &amp; Product Systems
@@ -125,7 +134,7 @@
 |---|---|---|
 | **职脉雷达 JobRadar** | 多源实习岗位发现看板：710+ 岗位公开视图、A/B/C 三级真实性核验、SHA-256 去重、0–100 规则评分与薪资×难度四象限散点。<br/>`PWA` `ECharts` `Data Pipeline` `Azure` | [**Azure 演示**](https://victorious-water-04fc89b00.4.azurestaticapps.net) · [Repo](https://github.com/2454683368/job-radar) |
 | **SQL 交互式 WASM 沙箱**<br/>*SQL-WASM-Lab* | 浏览器内运行 SQLite 3.49.1 WebAssembly 内存快照沙箱，6 张业务表、39 关实时执行与判题。<br/>`SQLite WASM` `SQL` `Python` `FinTech Data` | [Repo](https://github.com/2454683368/sql-wasm-lab) · [Vercel](https://gemini-sql-course.vercel.app) |
-| **财经新闻情绪监测**<br/>*News Sentiment Monitor* | 每日抓取财经新闻进行情绪打分，并与沪深 300 / 上证综指走势做描述性统计对照。<br/>`Python` `NLP` `Sentiment` `CSI 300` | [Repo](https://github.com/2454683368/financial-news-sentiment-monitor) |
+| **财经新闻情绪监测**<br/>*News Sentiment Monitor* | 每日抓取财经新闻进行情绪打分，并与沪深 300 / 上证综指走势做描述性统计对照。<br/>`Python` `NLP` `Sentiment` `CSI 300` | [评分工作台](https://2454683368.github.io/financial-news-sentiment-monitor/#score) · [三步评分演示](https://xiangyu-bao-portfolio.airyrowan65.chatgpt.site/#news) · [Repo](https://github.com/2454683368/financial-news-sentiment-monitor) |
 
 <details>
 <summary>📸 点击展开 JobRadar &amp; SQL WASM Lab 界面预览 / Click to preview</summary>
@@ -138,10 +147,18 @@
 
 ---
 
+<details>
+<summary>📸 财经新闻评分工作台 / View sentiment review interface</summary>
+<br/>
+<a href="https://2454683368.github.io/financial-news-sentiment-monitor/#score"><img src="./assets/news-sentiment-desktop.webp" width="100%" alt="财经新闻工作台：标题、模型和规则贡献、评分证据入口" /></a>
+</details>
+
+---
+
 ### 📫 Contact &amp; Availability
 
 > **求职意向**：金融垂类 AI Agent / AI 产品 / FinTech 数据分析实习  
 > **到岗时间**：2027 年 1 月初可到岗，每周 4–5 天（Shanghai）  
-> **说明**：所有在线演示均为离线 / 合成数据确定性回放，零后端、零密钥，不代表正式投资、授信审批或合规结论。  
+> **说明**：智绿审和工银智审的公开演示使用合成案卷回放；FundAI 展示脱敏架构。财经新闻情绪与指数只做描述性对照，不用于投资决策、授信审批或合规判断。  
 > **联系**：请通过招聘平台或邮件联系。
 

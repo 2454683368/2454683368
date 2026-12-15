@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+<title>FundAI public architecture diagram</title>
+<desc>Mock gateway and policy search feed a shared workbench with an auditable rules and ontology layer.</desc>
+<defs><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#dcded4" stroke-width="1"/></pattern></defs>
+<path fill="#f8f6ed" d="M0 0h1200v750H0z"/><path fill="url(#grid)" d="M0 0h1200v750H0z"/>
+<g font-family="system-ui, sans-serif" fill="#1c3540">
+<text x="71" y="92" font-size="23" font-weight="600" letter-spacing="3">PUBLIC ARCHITECTURE / FUNDAI</text>
+<text x="70" y="155" font-size="54" font-weight="700">FundAI Ontology Workbench</text>
+<path d="M72 192h1056M72 600h1056" stroke="#738887"/>
+<g stroke="#224858" stroke-width="2"><path fill="#fffdf5" d="M72 257h318v105H72zM72 421h318v105H72zM814 257h314v105H814zM814 421h314v105H814z"/><path fill="#194557" d="M461 303h277v178H461z"/><path fill="none" d="M390 309h35v38h36m-71 127h35v-42h36m277-85h38v-38h38m-76 123h38v42h38"/></g>
+<g font-weight="650" font-size="29"><text x="94" y="302">Policy retrieval</text><text x="94" y="466">Contract mocks</text><text x="835" y="302">Marketing ontology</text><text x="835" y="466">Rule checks</text></g>
+<g font-size="21" fill="#495d63"><text x="94" y="339">MCP search</text><text x="94" y="503">Mock data gateway</text><text x="835" y="339">OWL 2 model</text><text x="835" y="503">R01–R06 guardrails</text></g>
+<text x="599" y="382" text-anchor="middle" fill="#fffdf5" font-size="34" font-weight="650">Workbench</text>
+<text x="599" y="419" text-anchor="middle" fill="#e9f2ef" font-size="21">Fund Q&amp;A / data queries</text>
+<text x="71" y="658" font-size="25" fill="#8b402b">Architecture illustration · No production data</text></g>
+</svg>
