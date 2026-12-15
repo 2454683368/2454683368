@@ -12,7 +12,10 @@
   <a href="https://delightful-tree-0624e6b00.5.azurestaticapps.net"><img src="https://img.shields.io/badge/Portfolio-Azure%20Direct%20(No%20VPN)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Portfolio" /></a>
 </p>
 
-**[打开交互作品集 / Interactive Portfolio](https://xiangyu-bao-portfolio.airyrowan65.chatgpt.site/)** · 8 个项目、界面大图与操作演示  
+**首推案例 / Featured case：[公募基金 AI 问答与业务分析平台](https://xiangyu-bao-portfolio.airyrowan65.chatgpt.site/fund-qa)**  
+*Mutual Fund AI Q&A and Analytics · policy citations, data queries, and entity disambiguation (synthetic demo).*  
+
+**[打开交互作品集 / Interactive Portfolio](https://xiangyu-bao-portfolio.airyrowan65.chatgpt.site/)** · 9 个案例、界面大图与操作演示  
 [Azure 版 / Azure mirror](https://delightful-tree-0624e6b00.5.azurestaticapps.net/)
 
 > **核心方法论 / Core Philosophy**：LLM 负责语义理解、规划与质询；数值计算、合规校验与风险边界由 **Python 确定性规则引擎** 兜底，确保结果可追溯、可复算、可复核。  
@@ -52,6 +55,16 @@
 ---
 
 ### 1️⃣ 金融多智能体与合规风控 / FinTech Multi-Agent Systems
+
+#### 公募基金 AI 问答与业务分析平台（实习案例）
+
+制度问题找条款，业务数字先查口径，产品简称不唯一就先确认。这个案例讲我在实习中参与的技能编排、RAG 评测和取数核验。
+
+[案例详情](https://xiangyu-bao-portfolio.airyrowan65.chatgpt.site/fund-qa) · [三个交互场景](https://xiangyu-bao-portfolio.airyrowan65.chatgpt.site/fund-qa#demo) · [架构与取舍](https://xiangyu-bao-portfolio.airyrowan65.chatgpt.site/fund-qa#design)
+
+公开演示使用虚构制度、基金、渠道和数据，不连接实习单位系统。下方的 FundAI 本体工作台是独立的脱敏架构作品。
+
+---
 
 #### 🛡️ 智绿审 FinDebater-ESG — 欧盟 CBAM 合规筛查与多智能体编排审计平台
 <p>
