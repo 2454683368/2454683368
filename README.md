@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-# Hi, I'm Xiangyu Bao（鲍相宇）👋
+# Hi, I'm Tristan Bao 👋
 
 **金融硕士（智能金融方向） @ 上海对外经贸大学 · 金融垂类 AI Agent / AI 产品**  
 *M.S. in Finance (Smart Finance), SUIBE · Financial Vertical AI Agents &amp; Product Engineering*
